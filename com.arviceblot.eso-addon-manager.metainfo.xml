@@ -56,6 +56,17 @@
     </screenshots>
 
     <releases>
+        <release version="0.4.21" date="2026-05-20">
+            <description>
+                <p>
+                    Version 0.4.21 is a small patch for pesky scribs.
+                </p>
+                <ul>
+                    <li>New: Added "Clear Cache" button to settings to fix some rare download issues</li>
+                    <li>Fix: Backup paths for file dialogs</li>
+                </ul>
+            </description>
+        </release>
         <release version="0.4.20" date="2026-05-18">
             <description>
                 <p>
