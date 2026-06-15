@@ -45,7 +45,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/arviceblot/eso-addons",
-                    "commit": "51631b080c65149335f2d58b90401cfa378636ac"
+                    "commit": "c5f4f6a110c9b1318d666309bcb3e4a0f0ed5fae"
                 },
                 "cargo-sources.json",
                 {
