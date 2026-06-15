@@ -56,6 +56,21 @@
     </screenshots>
 
     <releases>
+        <release version="0.4.22" date="2026-06-15">
+            <description>
+                <p>
+                    Version 0.4.22 brings QOL updates.
+                </p>
+                <ul>
+                    <li>New: Open links to addons in app</li>
+                    <li>New: Warn when enabling TTC/Harvestmap downloads when not installed</li>
+                    <li>Fix: Reduce redundant TTC and Harvestmap update traffic</li>
+                    <li>Fix: Reset scroll for addon details and changelogs</li>
+                    <li>Change: Update dependencies</li>
+                </ul>
+            </description>
+        </release>
+
         <release version="0.4.21" date="2026-05-20">
             <description>
                 <p>
