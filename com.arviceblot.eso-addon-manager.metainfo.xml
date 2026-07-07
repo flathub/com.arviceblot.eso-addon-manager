@@ -56,6 +56,22 @@
     </screenshots>
 
     <releases>
+        <release version="0.4.23" date="2026-07-07">
+            <description>
+                <p>
+                    Version 0.4.23 gives a new coat of paint to Baar Dau.
+                </p>
+                <ul>
+                    <li>New: Separate table for installed Libraries</li>
+                    <li>New: Add column sorting to addon tables</li>
+                    <li>Fix: Missing dependencies not updating after certain addon changes</li>
+                    <li>Fix: Batch updating addons not correctly reporting updated status</li>
+                    <li>Fix: Addon table layout overflow</li>
+                    <li>Fix: Error when detecting installed addons with multiple addon directories</li>
+                    <li>Change: Update dependencies</li>
+                </ul>
+            </description>
+        </release>
         <release version="0.4.22" date="2026-06-15">
             <description>
                 <p>
@@ -70,7 +86,6 @@
                 </ul>
             </description>
         </release>
-
         <release version="0.4.21" date="2026-05-20">
             <description>
                 <p>
